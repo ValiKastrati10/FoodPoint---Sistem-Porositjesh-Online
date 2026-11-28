@@ -150,6 +150,58 @@ body{
     font-size: 16px;
 }
 
+/* Pjesa e css-esit per pjesen e "Why choose From Our Menu" */
+
+.menu-description{
+    margin-top: 55px;
+    padding: 35px 25px;
+    text-align: center;
+    background-color: rgb(255, 255, 255);
+    border-radius: 20px;
+}
+
+.menu-description h2{
+    font-size: 30px;
+    color: rgb(34,34,34);
+    margin-bottom: 15px;
+}
+
+.menu-description h2 span{
+    color: rgb(255,121,0);
+}
+
+.menu-description p{
+    color: rgb(80,80,80);
+    max-width: 700px;
+    margin: 0 auto;
+    line-height: 1.6;
+}
+
+.menu-benefits{
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.benefit{
+    background-color: rgb(255,248,241);
+    border: 1px solid rgb(238,238,238);
+    border-radius: 10px;
+    padding: 25px 15px;
+    flex: 1;
+    transition: transform 0.2s ease;
+}
+
+.benefit:hover{
+    transform: translateY(-5px);
+    border-color: rgb(255, 121, 0);
+}
+
+.benefit h3{
+    color: rgb(255, 121, 0);
+    margin-bottom: 10px;
+}
+
 /* Footeri */
 .footer {
     background-color: rgb(34, 34, 34);
@@ -162,11 +214,33 @@ body{
 }
 
 /* 
-Ktu e lash responsivitetin 
-(Me flexbox e kom ba se me grid sdi)
+E shtova pjesen tek media queries per section
 */
 
 @media screen and (max-width: 900px) {
+
+    .menu-description{
+        padding: 30px 20px;
+        margin-top: 45px;
+    }
+
+    .menu-description h2{
+        font-size: 26px;
+    }
+
+    .menu-description p{
+        font-size: 15px;
+        max-width: 600px;
+    }
+
+    .menu-benefits{
+        gap: 15px;
+    }
+
+    .benefit{
+        padding: 20px 12px;
+    }
+
     .menu-card {
         width: 48%;
     }
@@ -184,6 +258,23 @@ Ktu e lash responsivitetin
         gap: 12px;
     }
 
+    .menu-description{
+        padding: 25px 20px;
+    }
+
+    .menu-description h2{
+        font-size: 24px;
+    }
+
+    .menu-benefits{
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .benefit{
+        width: 100%;
+    }
+
     .footer {
         flex-direction: column;
         text-align: center;
@@ -197,5 +288,29 @@ Ktu e lash responsivitetin
 
     .menu-header h1 {
         font-size: 30px;
+    }
+
+    .menu-description{
+        margin-top: 35px;
+        padding: 22px 15px;
+    }
+
+    .menu-description p{
+        font-size: 13px;
+        line-height: 1.5;
+        margin-bottom: 20px;
+    }
+
+    .menu-benefits{
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .benefit{
+        padding: 18px 12px;
+    }
+
+    .benefit h3{
+        font-size: 16px;
     }
 }
